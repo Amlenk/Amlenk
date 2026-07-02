@@ -18,4 +18,4 @@ I build end-to-end ML systems: deep learning (PyTorch), survival analysis, Bayes
 
 Based in Ireland (Stamp 1G, valid to Apr 2027), also open to India and remote roles.
 
-Contact: amanlenka97@gmail.com
+Contact: amanlenka97@gmail.com · [LinkedIn](https://www.linkedin.com/in/amanlenka)
