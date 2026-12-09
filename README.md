@@ -16,9 +16,9 @@ I build end-to-end ML systems, from raw data to a deployed app: forecasting and 
 
 **[Nassau Candy Factory Reallocation & Shipping Optimizer](https://github.com/Amlenk/nassau-candy-optimization)** (new): supply-chain decision system that predicts shipping lead time (Gradient Boosting, R² 0.64), simulates moving each product to each of 5 factories, and ranks moves by a Speed vs. Profit priority with risk flags. Streamlit dashboard plus PDF research paper and executive summary.
 
-**[European Banking Churn Analytics](https://github.com/Amlenk/european-banking-churn-analytics)**: customer segmentation and churn modeling with calibrated LightGBM, SHAP and ROI-based retention thresholds, in a 5-tab Streamlit dashboard.
+**[European Banking Churn Analytics](https://github.com/Amlenk/european-banking-churn-analytics)**: customer segmentation and churn modeling with calibrated LightGBM, SHAP and ROI-based retention thresholds, in a 5-tab Streamlit dashboard. [Live demo](https://european-banking-churn-analytics-4cqckjnpxsxjgsoedfumfp.streamlit.app/)
 
-**[Clinical Readmission Predictor](https://github.com/Amlenk/clinical-readmission-predictor)**: MSc thesis. 30-day readmission risk with Keras 3, Optuna Bayesian HPO, SHAP explanations and a Streamlit triage app (25,000 patients).
+**[Clinical Readmission Predictor](https://github.com/Amlenk/clinical-readmission-predictor)**: MSc thesis. 30-day readmission risk with Keras 3, Optuna Bayesian HPO, SHAP explanations and a Streamlit triage app (25,000 patients). [Live demo](https://readmission-risk-aman.streamlit.app/)
 
 **[Dublin Bikes Forecast](https://github.com/Amlenk/dublin-bikes-forecast)**: live one-hour-ahead bike availability forecasts from a Dockerized FastAPI service, with an unattended data pipeline into cloud Postgres and CI. [Live demo](https://dublin-bikes-forecast.onrender.com)
 
