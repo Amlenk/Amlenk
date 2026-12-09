@@ -24,7 +24,7 @@ I build end-to-end ML systems, from raw data to a deployed app: forecasting and 
 
 **[SAP Procurement Orchestrator](https://github.com/Amlenk/sap-s4hana-procurement-orchestrator)**: LSTM quantile demand forecasting plus RAG contract parsing, served via FastAPI.
 
-**[ChronosFail](https://github.com/Amlenk/chronosfail)**: deep survival analysis for predictive maintenance (C-index 0.82).
+**[ChronosFail](https://github.com/Amlenk/chronosfail)**: deep survival analysis (DeepSurv) for predictive maintenance, served as a FastAPI survival-curve API.
 
 **[Siege Analytics Coach](https://siege-analytics-coach.vercel.app)**: live serverless analytics and LLM coaching platform.
 
