@@ -45,4 +45,4 @@ Python · SQL · PyTorch · Keras · scikit-learn · LightGBM · PyMC · Optuna 
 
 ## Contact
 
-🌐 [amlenk.github.io](https://amlenk.github.io) · amanlenka97@gmail.com · [LinkedIn](https://www.linkedin.com/in/amanlenka/) · [Resume](https://amlenk.github.io/resume/)
+🌐 [amlenk.github.io](https://amlenk.github.io) · amanlenka97@gmail.com · [LinkedIn](https://www.linkedin.com/in/amanlenka/) · [Resume](https://amlenk.github.io/resume/?v=20261209)
