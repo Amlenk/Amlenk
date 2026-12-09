@@ -1,21 +1,48 @@
 # Hi, I'm Aman
 
+🌐 **[amlenk.github.io](https://amlenk.github.io)**
+
 **Data Scientist** | MSc Data Analytics (NCI Dublin) | ex-founder of a grant-winning medical imaging device validated in hospital clinical trials.
 
-I build end-to-end ML systems: deep learning (PyTorch), survival analysis, Bayesian modeling, and GenAI/RAG, from data pipeline to deployed FastAPI service.
-
-## Featured work
-
-**[SAP Procurement Orchestrator](https://github.com/Amlenk/sap-s4hana-procurement-orchestrator)** — LSTM quantile demand forecasting + RAG contract parsing, served via FastAPI
-
-**[ChronosFail](https://github.com/Amlenk/chronosfail)** — deep survival analysis for predictive maintenance (C-index 0.82)
-
-**[Clinical Readmission Predictor](https://github.com/Amlenk/clinical-readmission-predictor)** — MSc thesis: Keras 3 + Optuna + SHAP + Streamlit triage app
-
-**[Siege Analytics Coach](https://siege-analytics-coach.vercel.app)** — live serverless analytics + LLM coaching platform
+I build end-to-end ML systems, from raw data to a deployed app: forecasting and optimization for supply chains, deep learning (PyTorch / Keras), survival analysis, Bayesian modeling, and GenAI/RAG, shipped as FastAPI services and Streamlit dashboards.
 
 ## About me
 
-Based in Ireland (Stamp 1G, valid to Apr 2027), also open to India and remote roles.
+- Currently focused on **decision systems for operations**: models that don't just predict, but recommend what to do next and flag the risk of doing it.
+- Comfortable across the stack: SQL and data pipelines, model validation done honestly (grouped CV, out-of-fold metrics), explainability with SHAP, and Docker / CI / cloud deployment.
+- Looking for Data Science / ML roles in **India**: onsite, hybrid or remote.
 
-Contact: amanlenka97@gmail.com · [LinkedIn](https://www.linkedin.com/in/amanlenka)
+## Featured work
+
+**[Nassau Candy Factory Reallocation & Shipping Optimizer](https://github.com/Amlenk/nassau-candy-optimization)** (new): supply-chain decision system that predicts shipping lead time (Gradient Boosting, R² 0.64), simulates moving each product to each of 5 factories, and ranks moves by a Speed vs. Profit priority with risk flags. Streamlit dashboard plus PDF research paper and executive summary.
+
+**[European Banking Churn Analytics](https://github.com/Amlenk/european-banking-churn-analytics)**: customer segmentation and churn modeling with calibrated LightGBM, SHAP and ROI-based retention thresholds, in a 5-tab Streamlit dashboard.
+
+**[Clinical Readmission Predictor](https://github.com/Amlenk/clinical-readmission-predictor)**: MSc thesis. 30-day readmission risk with Keras 3, Optuna Bayesian HPO, SHAP explanations and a Streamlit triage app (25,000 patients).
+
+**[Dublin Bikes Forecast](https://github.com/Amlenk/dublin-bikes-forecast)**: live one-hour-ahead bike availability forecasts from a Dockerized FastAPI service, with an unattended data pipeline into cloud Postgres and CI. [Live demo](https://dublin-bikes-forecast.onrender.com)
+
+**[SAP Procurement Orchestrator](https://github.com/Amlenk/sap-s4hana-procurement-orchestrator)**: LSTM quantile demand forecasting plus RAG contract parsing, served via FastAPI.
+
+**[ChronosFail](https://github.com/Amlenk/chronosfail)**: deep survival analysis for predictive maintenance (C-index 0.82).
+
+**[Siege Analytics Coach](https://siege-analytics-coach.vercel.app)**: live serverless analytics and LLM coaching platform.
+
+<details>
+<summary>More projects</summary>
+
+- [Neural Demand Forecast](https://github.com/Amlenk/neural-demand-forecast): multi-step LSTM with Monte Carlo Dropout uncertainty
+- [Delhi Bayesian LST](https://github.com/Amlenk/delhi-bayesian-lst): Bayesian (PyMC) land-surface temperature trends and projections
+- [Supply Chain Optimization](https://github.com/Amlenk/supply-chain-optimization): demand forecasting to safety stock and reorder points
+- [Telco Churn Analysis](https://github.com/Amlenk/telco-churn-analysis): SQL cohorts, Random Forest and an executive report
+- [AetherSens](https://amlenk.github.io/aethersens-converter/): mouse sensitivity converter and telemetry simulator
+
+</details>
+
+## Tech
+
+Python · SQL · PyTorch · Keras · scikit-learn · LightGBM · PyMC · Optuna · SHAP · FastAPI · Streamlit · Docker · PostgreSQL · GitHub Actions
+
+## Contact
+
+🌐 [amlenk.github.io](https://amlenk.github.io) · amanlenka97@gmail.com · [LinkedIn](https://www.linkedin.com/in/amanlenka) · [Resume](https://amlenk.github.io/resume/)
