@@ -14,7 +14,7 @@ I build end-to-end ML systems, from raw data to a deployed app: forecasting and 
 
 ## Featured work
 
-**[Nassau Candy Factory Reallocation & Shipping Optimizer](https://github.com/Amlenk/nassau-candy-optimization)** (new): supply-chain decision system that predicts shipping lead time (Gradient Boosting, R² 0.64), simulates moving each product to each of 5 factories, and ranks moves by a Speed vs. Profit priority with risk flags. Streamlit dashboard plus PDF research paper and executive summary.
+**[Nassau Candy Factory Reallocation & Shipping Optimizer](https://github.com/Amlenk/nassau-candy-optimization)** (new): supply-chain decision system that predicts shipping lead time (Gradient Boosting, R² 0.64), simulates moving each product to each of 5 factories, and ranks moves by a Speed vs. Profit priority with risk flags. Streamlit dashboard plus PDF research paper and executive summary. [Live demo](https://candyoptimizationamlenk.streamlit.app/)
 
 **[European Banking Churn Analytics](https://github.com/Amlenk/european-banking-churn-analytics)**: customer segmentation and churn modeling with calibrated LightGBM, SHAP and ROI-based retention thresholds, in a 5-tab Streamlit dashboard. [Live demo](https://european-banking-churn-analytics-4cqckjnpxsxjgsoedfumfp.streamlit.app/)
 
