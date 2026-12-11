@@ -2,7 +2,7 @@
 
 🌐 **[amlenk.github.io](https://amlenk.github.io)**
 
-**Data Scientist** | MSc Data Analytics (NCI Dublin) | ex-founder of a grant-winning medical imaging device validated in hospital clinical trials.
+**Data Scientist** | MSc Data Analytics (NCI Dublin) | Founding member of a VIT-TBI-incubated team behind a grant-winning medical imaging device validated in hospital clinical trials.
 
 I build end-to-end ML systems, from raw data to a deployed app: forecasting and optimization for supply chains, deep learning (PyTorch / Keras), survival analysis, Bayesian modeling, and GenAI/RAG, shipped as FastAPI services and Streamlit dashboards.
 
